@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KHAOKHAO — Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg class="flame" viewBox="0 0 24 32" aria-hidden="true">
+          <path fill="#d1452e" d="M12 1C13 7 7 9.5 7 15c0 2 1 3.6 2.2 4.6C8.4 18.8 8.6 17 10 15.5c-.3 3.4 3.4 4.6 3.4 8 0 1.5-.6 2.8-1.5 3.7 4-.8 7.1-4 7.1-8.3C19 12.5 13.5 9 12 1z"/>
+          <path fill="#e79c3c" d="M11 20.5c-1.6 1.4-1.8 3.2-1 4.6.5 1 1.3 1.6 2.4 1.9-.8-.9-1.2-2-.8-3.2.3-.9 1-1.6 1.4-2.6.9 1.2.9 2.7.2 3.9 1.4-.8 2.3-2.2 2.1-3.9-.3-2.5-2.7-3.6-3-6.2-1.9 2-1.6 4.2-1.3 5.5z"/>
+        </svg>
+        KHAOKHAO
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <a class="btn btn-ember" href="tel:+919000000000">Order now</a>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <h1>Get in Touch</h1>
+    <p class="lead">Book a table, place an order, or just say hi.</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="form-card">
+          <h2>Send us a message</h2>
+          <form action="https://example.com/submit" method="post">
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Your name">
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 — or local">
+              </div>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email — optional">
+            </div>
+            <div class="field">
+              <label for="service">Service type</label>
+              <select id="service" name="service">
+                <option value="">Select one...</option>
+                <option value="dine">Dine-in</option>
+                <option value="pickup">Pickup</option>
+                <option value="delivery">Delivery order</option>
+                <option value="feedback">Feedback / suggestion</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="How can we help you? (table size, special requests, allergies, feedback...)" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-ember" style="width:100%;">Send message</button>
+          </form>
+        </div>
+        <div class="contact-side">
+          <h2>Visit us</h2>
+          <div class="block">
+            <h3>Directions</h3>
+            <p><strong>KHAOKHAO Kitchen</strong><br>12, Coal Street, Food Quarter<br>City Area, 400001</p>
+            <p style="margin-top:10px;">Buses: Routes 12, 34, 56 — Coal Street stop.<br>Nearest landmark: The Clay Oven Restaurant.</p>
+          </div>
+          <div class="block">
+            <h3>We're open</h3>
+            <table class="hours-table">
+              <tr>
+                <th>Monday – Thursday</th>
+                <td>11 AM – 11 PM</td>
+              </tr>
+              <tr>
+                <th>Friday – Saturday</th>
+                <td>11 AM – 12 AM</td>
+              </tr>
+              <tr>
+                <th>Sunday</th>
+                <td>11 AM – 10 PM</td>
+              </tr>
+            </table>
+          </div>
+          <div class="block">
+            <h3>Contact</h3>
+            <p><a href="tel:+919000000000" class="btn btn-ghost" style="width:100%; text-align:center;">+91 90000 00000</a></p>
+            <p style="margin-top:8px;">
+              Follow us on social — we share food tips, events, and the occasional fire story.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head center">
+        <h2>Delivery only for...</h2>
+        <div class="area-tags" style="margin-bottom:0;">
+          <span>Coal Street</span>
+          <span>Food Quarter</span>
+          <span>West Suburbs</span>
+          <span>Green Lane</span>
+          <span>Downtown</span>
+        </div>
+        <p style="color:var(--smoke-dim); font-size:0.9rem; margin-top:12px;">5km radius from our kitchen at Coal Street.</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
